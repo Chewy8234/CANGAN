@@ -1,4 +1,4 @@
-# HFL-DNN-GAN-NIDS
+# CAN GAN
 
 A Hierarchical Federated Learning and GAN-based Network Intrusion Detection System for private and IoT networks.
 
